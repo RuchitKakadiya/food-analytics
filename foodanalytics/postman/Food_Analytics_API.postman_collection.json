@@ -1,0 +1,47 @@
+{
+	"info": {
+		"_postman_id": "7a26fb31-e01f-4ba1-af27-0c2b38bca4d6",
+		"name": "Food_Analytics_API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47593451",
+		"_collection_link": "https://myweb1112-6419912.postman.co/workspace/myweb11's-Workspace~c97efed3-b305-4677-89bf-4ad229738529/collection/47593451-7a26fb31-e01f-4ba1-af27-0c2b38bca4d6?action=share&source=collection_link&creator=47593451"
+	},
+	"item": [
+		{
+			"name": "Average Calories (Purchased Only)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Top 3 Favorite Dishes (<1000 calories)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Top 3 Protein-to-Cost Meals",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:9090/simple/protein-cost",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9090",
+					"path": [
+						"simple",
+						"protein-cost"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
